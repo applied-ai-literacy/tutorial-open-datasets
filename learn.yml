@@ -1,0 +1,22 @@
+# How this appears on Learn, the Wunderkammer Labs learning library. Change it here, not in Learn.
+title: Curating Ethical Open Datasets
+description: Prepare a dataset for responsible release. You check it for sensitive content and consent, use AI
+  to help describe it, document rights and provenance, and publish it on GitHub.
+topics:
+  - data-workflows
+  - ai-practice
+tools:
+  - Azure AI Vision
+  - Excel
+  - GitHub
+difficulty: Advanced
+duration: About 2 hours
+needs: A Microsoft account with access to Azure AI Vision and Excel, a GitHub account, and a dataset you have
+  the right to share.
+license:
+  name: MIT
+  path: LICENSE
+attachments:
+  - path: deliverables/REFLECTION.md
+    page: README.md
+    label: Reflection template
