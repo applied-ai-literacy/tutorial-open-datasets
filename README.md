@@ -5,6 +5,8 @@
 
 *Accessibility verified: screen-reader friendly, plain-language compliant*
 
+Built as part of the [Applied AI Innovation and Research Enablement (AIRE) program](https://github.com/aire-program).
+
 Open data enables collaboration, innovation, and transparency—but curating and publishing datasets responsibly requires care.  
 This tutorial guides you through the process of preparing, describing, and releasing ethical open datasets using **Azure AI Vision**, **Excel**, and **GitHub**. You’ll assess data sensitivity, generate structured metadata with AI assistance, and publish datasets that meet ethical, legal, and accessibility standards.  
 By the end, you’ll know how to create a reusable, well-documented dataset that balances openness with privacy, consent, and equity.
@@ -95,5 +97,4 @@ By the end, you’ll know how to create a reusable, well-documented dataset that
 - [ ] Dataset published with documentation on GitHub.  
 - [ ] Reflection written in `/deliverables/REFLECTION.md`.  
 
-© 2025 Ethan Watrall. Licensed under the MIT License.  
-Part of the *Applied AI Literacy in the Humanities & Social Sciences — Institutional Pilot* series.
+© 2025 Ethan Watrall. Licensed under the MIT License.
