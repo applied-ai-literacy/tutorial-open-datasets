@@ -28,6 +28,8 @@ By the end, you’ll know how to create a reusable, well-documented dataset that
 - A dataset of images, text, or tabular records you have rights and consent to share.  
 - Basic familiarity with open licensing and repository management.  
 
+> **Before you start:** Microsoft will retire the Azure AI Vision image analysis service on September 25, 2028. This tutorial works until then.
+
 ## Hands-On Build
 
 ### Step 1 – Assess Data Sensitivity and Rights  
