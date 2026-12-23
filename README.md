@@ -14,7 +14,7 @@ By the end, you’ll know how to create a reusable, well-documented dataset that
 - Use **Azure AI Vision** to generate descriptive metadata automatically.  
 - Review, edit, and validate metadata in **Excel**.  
 - Publish datasets and metadata transparently on **GitHub**.  
-- Reflect on ethical challenges in `/deliverables/REFLECTION.md`.  
+- Reflect on ethical challenges in [`/deliverables/REFLECTION.md`](deliverables/REFLECTION.md).  
 
 ## Tools You’ll Use
 - **Azure AI Vision** – to extract metadata and validate image or text content.  
@@ -89,11 +89,11 @@ By the end, you’ll know how to create a reusable, well-documented dataset that
 - **Accessibility gaps?** Add text alternatives for media and test screen-reader compatibility on GitHub.  
 
 ## Deliverable Checklist
-- [x] Dataset reviewed for consent and sensitivity.  
-- [x] Metadata generated with Azure AI Vision.  
-- [x] Metadata validated and licensed in Excel.  
-- [x] Dataset published with documentation on GitHub.  
-- [x] Reflection written in `/deliverables/REFLECTION.md`.  
+- [ ] Dataset reviewed for consent and sensitivity.  
+- [ ] Metadata generated with Azure AI Vision.  
+- [ ] Metadata validated and licensed in Excel.  
+- [ ] Dataset published with documentation on GitHub.  
+- [ ] Reflection written in `/deliverables/REFLECTION.md`.  
 
 © 2025 Ethan Watrall. Licensed under the MIT License.  
 Part of the *Applied AI Literacy in the Humanities & Social Sciences — Institutional Pilot* series.
